@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wake of the Gods — Jeu de pirates coopératif en pixel art</title>
+<meta name="description" content="Wake of the Gods : un jeu de pirates en pixel art, en équipage de 1 à 4 joueurs. Naviguez, abordez, pêchez, défiez des boss et réveillez cinq dieux.">
+<link rel="icon" href="img/icone.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#haut"><img src="img/icone.png" alt="" width="32" height="32"><span>Wake of the Gods</span></a>
+  <nav>
+    <a href="#jeu">Le jeu</a>
+    <a href="#galerie">Images</a>
+    <a href="#jouer">Jouer</a>
+    <a class="btn small" href="#telecharger">Télécharger</a>
+  </nav>
+</header>
+
+<main id="haut">
+
+<section class="hero" style="background-image:linear-gradient(180deg,rgba(8,18,32,.35),rgba(8,18,32,.92)),url(img/hero.jpg)">
+  <img class="logo" src="img/logo.png" alt="Wake of the Gods" width="600">
+  <p class="accroche">Pirates en équipage, de 1 à 4 joueurs.<br>Hissez les voiles, abordez les navires ennemis et réveillez les cinq dieux de la mer.</p>
+  <div class="actions">
+    <a class="btn" href="#telecharger">Télécharger le jeu</a>
+    <a class="btn ghost" href="#galerie">Voir des images</a>
+  </div>
+  <p class="meta">Gratuit · Windows · Solo ou coopération en ligne</p>
+</section>
+
+<section id="jeu" class="bloc">
+  <h2>Un équipage, un bateau, des îles à explorer</h2>
+  <div class="cartes">
+    <article>
+      <h3>⚓ Naviguez pour de vrai</h3>
+      <p>Barre, voiles, ancre, vent qui tourne : chaque poste du bateau se tient à la main. Choisissez un sloop, un brigantin ou un galion selon la taille de votre équipage.</p>
+    </article>
+    <article>
+      <h3>🤝 Jouez à plusieurs</h3>
+      <p>Jusqu’à quatre pirates à bord. Un joueur à la barre, un au canon, un au grappin : on se répartit les postes et on s’entraide. Rejoignez un ami par son adresse ou un code d’invitation.</p>
+    </article>
+    <article>
+      <h3>⚔️ Abordages et combats</h3>
+      <p>Sabre, coup chargé, roulade, cocktails Molotov, canons et grappin. Coulez les navires ennemis, ou sautez à leur bord pour affronter leur équipage.</p>
+    </article>
+    <article>
+      <h3>🗺️ Une carte à l’échelle</h3>
+      <p>Chaque île découverte est relevée sur la carte des mers : côtes, criques, sentiers, grottes, épaves et coffres cachés. Fixez un cap et partez.</p>
+    </article>
+    <article>
+      <h3>🔱 Cinq dieux à réveiller</h3>
+      <p>Chaque baie cache le temple d’un dieu, avec sa propre forme, son lieu et ses épreuves. Aucun ne ressemble à un autre.</p>
+    </article>
+    <article>
+      <h3>🎣 Pêche, butin, peinture</h3>
+      <p>Pêchez depuis le ponton ou le pont, échangez au port, améliorez vos armes et repeignez votre bateau aux couleurs de votre équipage.</p>
+    </article>
+  </div>
+</section>
+
+<section class="bloc sombre split">
+  <img src="img/voiles.jpg" alt="Un galion vu d’en haut" loading="lazy">
+  <div>
+    <h2>Un navire à mener ensemble</h2>
+    <p>Chaque poste du pont se prend à la main : on hisse les voiles, on tient la barre, on charge les canons. Et votre pirate est à votre image.</p>
+    <ul class="coches">
+      <li>Trois bateaux : sloop, brigantin, galion</li>
+      <li>Visage, corpulence, coiffure, chapeau, vêtements</li>
+      <li>Atelier de peinture du bateau par rang de réputation</li>
+    </ul>
+  </div>
+</section>
+
+<section id="galerie" class="bloc">
+  <h2>Images du jeu</h2>
+  <div class="galerie">
+    <figure class="large"><img src="img/camera.jpg" alt="Deux navires pirates en pleine nuit" loading="lazy"><figcaption>Deux navires, une mer de nuit</figcaption></figure>
+    <figure><img src="img/barre.jpg" alt="Un galion de face, à la barre" loading="lazy"><figcaption>À la barre du galion</figcaption></figure>
+    <figure><img src="img/carte.jpg" alt="La carte des mers, île relevée" loading="lazy"><figcaption>La carte des mers, à l’échelle réelle</figcaption></figure>
+    <figure><img src="img/naufrage.jpg" alt="Un navire ennemi qui sombre" loading="lazy"><figcaption>Un navire ennemi sombre</figcaption></figure>
+    <figure><img src="img/cale.jpg" alt="La cale inondée d’un navire ennemi" loading="lazy"><figcaption>L’eau monte dans la cale</figcaption></figure>
+    <figure class="large"><img src="img/crabite.jpg" alt="Le boss Crabite Dur" loading="lazy"><figcaption>Crabite Dur, le boss crabe de l’îlot</figcaption></figure>
+  </div>
+</section>
+
+<section id="jouer" class="bloc sombre">
+  <h2>Comment jouer</h2>
+  <div class="cartes deux">
+    <article>
+      <h3>Commandes</h3>
+      <ul class="touches">
+        <li><kbd>Z</kbd><kbd>Q</kbd><kbd>S</kbd><kbd>D</kbd> ou flèches : marcher</li>
+        <li><kbd>Espace</kbd> : sauter</li>
+        <li><kbd>E</kbd> : agir (barre, voiles, ancre, canons)</li>
+        <li><kbd>R</kbd> : agir autrement (affaler les voiles…)</li>
+        <li><kbd>B</kbd> : sortir ou ranger la boussole</li>
+        <li><kbd>Échap</kbd> : menu</li>
+      </ul>
+    </article>
+    <article>
+      <h3>Jouer avec des amis</h3>
+      <ol>
+        <li>L’hôte choisit son bateau et clique sur <b>Héberger une partie</b>.</li>
+        <li>Il donne son <b>adresse IP</b> ou son <b>code d’invitation</b>.</li>
+        <li>Les amis cliquent sur <b>Rejoindre un ami</b> et la saisissent.</li>
+        <li>Tout le monde doit avoir la <b>même version</b> : le lanceur propose « Mettre à jour ».</li>
+      </ol>
+    </article>
+  </div>
+</section>
+
+<section id="telecharger" class="bloc telecharger">
+  <h2>Embarquez</h2>
+  <p>Le lanceur (la « salle de jeux ») télécharge le jeu et le met à jour tout seul.</p>
+  <a class="btn grand" href="https://github.com/point13013-ship-it/jeu-de-pirates/releases/download/v2026.11.09-2241/Lanceur.zip">Télécharger le lanceur (Windows)</a>
+  <ol class="etapes">
+    <li>Décompressez <code>Lanceur.zip</code>, puis ouvrez <code>Jouer.bat</code>.</li>
+    <li>Cliquez sur « Mettre à jour » pour récupérer la dernière version.</li>
+    <li>Windows peut afficher « Windows a protégé votre ordinateur » (le jeu n’est pas signé) : cliquez sur « Informations complémentaires », puis « Exécuter quand même ».</li>
+  </ol>
+  <p class="petit"><a href="https://github.com/point13013-ship-it/jeu-de-pirates/releases">Toutes les versions</a> · <a href="https://github.com/point13013-ship-it/jeu-de-pirates">Code sur GitHub</a></p>
+</section>
+
+</main>
+
+<footer>
+  <img src="img/logo.png" alt="" width="140">
+  <p>Wake of the Gods — un jeu de pirates en pixel art, fait avec Godot.</p>
+</footer>
+
+</body>
+</html>
