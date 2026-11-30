@@ -8,7 +8,7 @@
 <meta property="og:title" content="Wake of the Gods — Jeu de pirates en coopération">
 <meta property="og:description" content="Un équipage, un navire, cinq dieux à réveiller. Gratuit sur Windows.">
 <meta property="og:image" content="https://point13013-ship-it.github.io/jeu-de-pirates/img/hero.jpg">
-<meta name="theme-color" content="#0a1424">
+<meta name="theme-color" content="#08111f">
 <link rel="icon" href="img/icone.png">
 <link rel="preload" href="fonts/PirataOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
@@ -30,27 +30,29 @@
 
 <!-- ============ HERO ============ -->
 <section class="hero">
-  <div class="hero-img" style="background-image:url(img/hero.jpg)"></div>
+  <div class="hero-parallax" id="parallax"><div class="hero-img" style="background-image:url(img/hero.jpg)"></div></div>
   <div class="hero-voile"></div>
+  <canvas class="embruns" id="embruns" aria-hidden="true"></canvas>
   <div class="hero-contenu">
-    <img class="logo" src="img/logo.png" alt="Wake of the Gods" width="560">
-    <p class="accroche">Un équipage, un navire, cinq dieux à réveiller.</p>
-    <p class="sous">Jeu de pirates en coopération, de 1 à 4 joueurs. Hissez les voiles, abordez les navires ennemis et suivez le sillage des dieux de la mer.</p>
-    <div class="actions">
+    <img class="logo entree" style="--d:.1s" src="img/logo.png" alt="Wake of the Gods" width="560">
+    <p class="accroche entree" style="--d:.45s">Un équipage, un navire, cinq dieux à réveiller.</p>
+    <p class="sous entree" style="--d:.7s">Jeu de pirates en coopération, de 1 à 4 joueurs. Hissez les voiles, abordez les navires ennemis et suivez le sillage des dieux de la mer.</p>
+    <div class="actions entree" style="--d:.95s">
       <a class="btn grand" href="#telecharger">Télécharger gratuitement</a>
       <a class="btn ghost grand" href="#galerie">Voir le jeu</a>
     </div>
-    <p class="meta">Windows · Solo ou en ligne avec vos amis</p>
+    <p class="meta entree" style="--d:1.15s">Windows · Solo ou en ligne avec vos amis</p>
   </div>
   <a class="defile" href="#chiffres" aria-label="Descendre"><span></span></a>
+  <div class="vagues" aria-hidden="true"><i></i><i></i><i></i></div>
 </section>
 
 <!-- ============ CHIFFRES ============ -->
 <section class="chiffres" id="chiffres">
-  <div><b>1 – 4</b><span>pirates à bord</span></div>
-  <div><b>3</b><span>navires : sloop, brigantin, galion</span></div>
-  <div><b>5</b><span>dieux et leurs temples</span></div>
-  <div><b>2</b><span>boss légendaires</span></div>
+  <div class="reveal"><b><span class="fixe">1 – </span><span data-compte="4">4</span></b><span>pirates à bord</span></div>
+  <div class="reveal"><b data-compte="3">3</b><span>navires : sloop, brigantin, galion</span></div>
+  <div class="reveal"><b data-compte="5">5</b><span>dieux et leurs temples</span></div>
+  <div class="reveal"><b data-compte="2">2</b><span>boss légendaires</span></div>
 </section>
 
 <!-- ============ NAVIGATION ============ -->
@@ -65,7 +67,7 @@
       <li>Atelier de peinture pour repeindre votre bateau</li>
     </ul>
   </div>
-  <figure class="visuel reveal"><img src="img/voiles.jpg" alt="Un galion vu d’en haut, toutes voiles dehors" loading="lazy"></figure>
+  <figure class="visuel reveal droite"><img src="img/voiles.jpg" alt="Un galion vu d’en haut, toutes voiles dehors" loading="lazy"></figure>
 </section>
 
 <section class="bloc rangee inverse" id="carte">
@@ -79,22 +81,23 @@
       <li>Eaux calmes, eaux disputées : choisissez vos risques</li>
     </ul>
   </div>
-  <figure class="visuel reveal"><img src="img/carte_port.jpg" alt="La carte des mers avec Port-Cayonne et l’île du Croc" loading="lazy"></figure>
+  <figure class="visuel reveal gauche"><img src="img/carte_port.jpg" alt="La carte des mers avec Port-Cayonne et l’île du Croc" loading="lazy"></figure>
 </section>
 
 <!-- ============ COMBAT ============ -->
 <section class="bloc sombre" id="combat">
+  <div class="separateur haut" aria-hidden="true"></div>
   <div class="entete reveal">
     <p class="surtitre">Combattre</p>
     <h2>Canons, abordages et boss</h2>
     <p>Perforez la coque d’un navire ennemi et regardez l’eau monter dans sa cale, ou sautez à son bord, sabre au clair. À terre, des boss à plusieurs phases vous attendent.</p>
   </div>
   <div class="trio">
-    <figure class="reveal"><img src="img/naufrage.jpg" alt="Un navire ennemi sombre" loading="lazy"><figcaption><b>Coque percée</b>Chaque boulet fait entrer l’eau : l’ennemi coule quand sa cale est pleine.</figcaption></figure>
-    <figure class="reveal"><img src="img/cale.jpg" alt="La cale inondée d’un navire ennemi" loading="lazy"><figcaption><b>Cale inondée</b>Son charpentier bouche les trous avec des planches. À vous d’aller plus vite.</figcaption></figure>
-    <figure class="reveal"><img src="img/crabite.jpg" alt="Le boss Crabite Dur sur son île" loading="lazy"><figcaption><b>Crabite Dur</b>Un crabe géant de l’îlot, en trois phases. Sa pince finit en vitrine au port.</figcaption></figure>
+    <figure class="reveal carte-3d"><div class="cadre"><img src="img/naufrage.jpg" alt="Un navire ennemi sombre" loading="lazy"></div><figcaption><b>Coque percée</b>Chaque boulet fait entrer l’eau : l’ennemi coule quand sa cale est pleine.</figcaption></figure>
+    <figure class="reveal carte-3d"><div class="cadre"><img src="img/cale.jpg" alt="La cale inondée d’un navire ennemi" loading="lazy"></div><figcaption><b>Cale inondée</b>Son charpentier bouche les trous avec des planches. À vous d’aller plus vite.</figcaption></figure>
+    <figure class="reveal carte-3d"><div class="cadre"><img src="img/crabite.jpg" alt="Le boss Crabite Dur sur son île" loading="lazy"></div><figcaption><b>Crabite Dur</b>Un crabe géant de l’îlot, en trois phases. Sa pince finit en vitrine au port.</figcaption></figure>
   </div>
-  <figure class="large reveal"><img src="img/tentacrapule.jpg" alt="Les attaques du boss Tentacrapule" loading="lazy"><figcaption><b>Tentacrapule, le pirate-pieuvre</b>Huit bras, huit armes : vol de sabre, nuages d’encre, plongées sous l’eau. Il faut lire ses attaques pour survivre.</figcaption></figure>
+  <figure class="boss reveal"><div class="cadre"><img src="img/tentacrapule.jpg" alt="Les attaques du boss Tentacrapule" loading="lazy"></div><figcaption><b>Tentacrapule, le pirate-pieuvre</b>Huit bras, huit armes : vol de sabre, nuages d’encre, plongées sous l’eau. Il faut lire ses attaques pour survivre.</figcaption></figure>
 </section>
 
 <!-- ============ DIEUX ============ -->
@@ -105,25 +108,26 @@
     <p>Chaque dieu règne sur sa baie et son temple, avec une forme, un lieu et des épreuves qui n’appartiennent qu’à lui. Aucun ne ressemble à un autre.</p>
   </div>
   <div class="dieux">
-    <article class="dieu ignis reveal"><h3>Ignis</h3><p>La forge, les braises et les souffles ardents.</p></article>
-    <article class="dieu gaia reveal"><h3>Gaia</h3><p>Racines, clairières et sanctuaire vivant.</p></article>
-    <article class="dieu nyx reveal"><h3>Nyx</h3><p>Un lagon de lueurs et d’îlots-miroirs.</p></article>
-    <article class="dieu thalassa reveal"><h3>Thalassa</h3><p>Une corniche battue par la mer.</p></article>
-    <article class="dieu aquilon reveal"><h3>Aquilon</h3><p>Le vent, et un chant à déterrer.</p></article>
+    <article class="dieu ignis reveal carte-3d"><span class="orbe"></span><h3>Ignis</h3><p>La forge, les braises et les souffles ardents.</p></article>
+    <article class="dieu gaia reveal carte-3d"><span class="orbe"></span><h3>Gaia</h3><p>Racines, clairières et sanctuaire vivant.</p></article>
+    <article class="dieu nyx reveal carte-3d"><span class="orbe"></span><h3>Nyx</h3><p>Un lagon de lueurs et d’îlots-miroirs.</p></article>
+    <article class="dieu thalassa reveal carte-3d"><span class="orbe"></span><h3>Thalassa</h3><p>Une corniche battue par la mer.</p></article>
+    <article class="dieu aquilon reveal carte-3d"><span class="orbe"></span><h3>Aquilon</h3><p>Le vent, et un chant à déterrer.</p></article>
   </div>
 </section>
 
 <!-- ============ COOP ============ -->
 <section class="bloc sombre coop" id="coop">
+  <div class="separateur haut" aria-hidden="true"></div>
   <div class="entete reveal">
     <p class="surtitre">En équipage</p>
     <h2>Embarquez avec vos amis</h2>
     <p>Jusqu’à quatre pirates sur le même pont : un à la barre, un au canon, un au grappin. Un poste ne sert qu’à un joueur à la fois, mais on peut toujours charger le canon d’un camarade.</p>
   </div>
-  <ol class="etapes-coop reveal">
-    <li><b>1</b><span>L’hôte choisit son bateau et clique sur <em>Héberger une partie</em>.</span></li>
-    <li><b>2</b><span>Il donne son adresse IP ou son code d’invitation.</span></li>
-    <li><b>3</b><span>Les amis cliquent sur <em>Rejoindre un ami</em> et la saisissent.</span></li>
+  <ol class="etapes-coop">
+    <li class="reveal"><b>1</b><span>L’hôte choisit son bateau et clique sur <em>Héberger une partie</em>.</span></li>
+    <li class="reveal"><b>2</b><span>Il donne son adresse IP ou son code d’invitation.</span></li>
+    <li class="reveal"><b>3</b><span>Les amis cliquent sur <em>Rejoindre un ami</em> et la saisissent.</span></li>
   </ol>
 </section>
 
@@ -132,6 +136,7 @@
   <div class="entete reveal">
     <p class="surtitre">Images</p>
     <h2>Le jeu en images</h2>
+    <p>Cliquez sur une image pour l’agrandir, puis naviguez avec les flèches.</p>
   </div>
   <div class="galerie">
     <button class="vignette large reveal" data-src="img/camera.jpg" data-leg="Deux navires, une mer de nuit"><img src="img/camera.jpg" alt="Deux navires pirates en pleine nuit" loading="lazy"><span>Deux navires, une mer de nuit</span></button>
@@ -147,7 +152,7 @@
   <div class="parchemin reveal">
     <h2>Prenez la mer</h2>
     <p>Le lanceur télécharge le jeu et le met à jour tout seul. C’est gratuit.</p>
-    <a class="btn grand" href="https://github.com/point13013-ship-it/jeu-de-pirates/releases/download/v2026.11.09-2241/Lanceur.zip">Télécharger pour Windows</a>
+    <a class="btn grand pulse" href="https://github.com/point13013-ship-it/jeu-de-pirates/releases/download/v2026.11.09-2241/Lanceur.zip">Télécharger pour Windows</a>
     <ol class="etapes">
       <li>Décompressez <code>Lanceur.zip</code>, puis ouvrez <code>Jouer.bat</code>.</li>
       <li>Cliquez sur « Mettre à jour » pour obtenir la dernière version.</li>
@@ -170,8 +175,9 @@
 
 <div class="lightbox" id="lightbox" hidden>
   <button class="fermer" aria-label="Fermer">×</button>
-  <img alt="">
-  <p></p>
+  <button class="fleche prec" aria-label="Image précédente">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="fleche suiv" aria-label="Image suivante">›</button>
 </div>
 
 <script src="script.js"></script>
